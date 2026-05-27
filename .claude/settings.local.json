@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ha_ni\\\\Desktop\\\\OneTwo-Spring\\\\MarkDown Editor\" -Recurse)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(ConvertTo-Json -Depth 10)"
+    ]
+  }
+}
